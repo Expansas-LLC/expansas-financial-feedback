@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Confidential support request
+    url: mailto:support@expansas.com?subject=Private%20Support%20Request
+    about: Use email if your report contains sensitive data or credentials.
